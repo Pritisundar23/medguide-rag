@@ -1,0 +1,12 @@
+pymupdf
+langchain-text-splitters
+sentence-transformers
+chromadb
+rank-bm25
+python-dotenv
+google-genai
+fastapi
+uvicorn
+streamlit
+ragas
+pytest
